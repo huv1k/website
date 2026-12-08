@@ -33,7 +33,7 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "hastscript": "9.0.3",
-    "lefthook": "2.3.1",
+    "lefthook": "2.3.2",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
     "wrangler": "4.171.1"
