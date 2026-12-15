@@ -34,7 +34,7 @@
     "@types/react": "19.3.4",
     "hastscript": "9.0.3",
     "lefthook": "2.3.3",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
     "wrangler": "4.173.1"
   },
