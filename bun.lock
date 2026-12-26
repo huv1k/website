@@ -9,7 +9,7 @@
         "@astrojs/mdx": "8.2.1",
         "@astrojs/rss": "4.0.20",
         "@astrojs/sitemap": "3.7.8",
-        "@fontsource/space-mono": "5.3.1",
+        "@fontsource/space-mono": "6.0.0",
         "@lucide/astro": "1.96.0",
         "astro": "7.5.3",
         "cf-workers-og": "3.0.1",
@@ -192,7 +192,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@fontsource/space-mono": ["@fontsource/space-mono@5.3.1", "", {}, "sha512-9GvOsaKXmry6gyltiNRn9fziPrYSHnAL6icqdl5KSujwjFFLaaaBjjSpZHg93LLYeoO9CQTTGpq+BH/bTmifDw=="],
+    "@fontsource/space-mono": ["@fontsource/space-mono@6.0.0", "", {}, "sha512-gwL/cN6um1agd+wAeK4l1q5zKyOvgPeZ64bAxBWzgTMYswoACEyvXHnEtq+vA8XYAaHsTUSk8K/4byhNUNeAgw=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
